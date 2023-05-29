@@ -13,7 +13,7 @@ Group members are:
 ## Group meeting reports
 Our Group meeting reports are 
 1. Report 1 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%201/1%20Group%20Meeting%20Report%20template.docx)
-1. Report 2
+1. Report 2 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%202/2%20Group%20Meeting%20Report%20template.docx)
 1. Report 3
 
 ## Personas 
