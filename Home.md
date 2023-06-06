@@ -31,3 +31,11 @@ We done one document for 3 personas
 Our document for Resource needs
 1. Resource Needs [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%202/resource_needs.docx)
 
+## Gantt Chart
+We struggle a bit, but we manage to fix it on the end
+1. Gantt Chart [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%202/Agile%20Gantt%20chart.xlsx)
+
+## Risk Register
+
+
+## User Acceptance Test (UAT)
