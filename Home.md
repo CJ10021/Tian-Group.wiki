@@ -5,10 +5,13 @@ Group members are:
 * Gurp
 
 # Table of Content
-1. Group meeting reports
+1. Group Meeting Reports
+1. Stakeholder Register
 1. Personas 
-1. Resource planning
+1. Resource Needs
 1. Gantt Chart 
+1. Risk Register
+1. User Acceptance Test (UAT)
 
 ## Group meeting reports
 Our Group meeting reports are 
