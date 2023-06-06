@@ -14,7 +14,7 @@ Group members are:
 1. User Acceptance Test (UAT)
 
 ## Group meeting reports
-Our Group meeting reports. For One document we done each one, so that we done early and help each other
+Our Group meeting reports
 1. Group Meeting Report 1 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%201/1%20Group%20Meeting%20Report%20template.docx)
 1. Group Meeting Report 2 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%202/2%20Group%20Meeting%20Report%20template.docx)
 1. Group Meeting Report 3 [Click here]()
@@ -22,4 +22,12 @@ Our Group meeting reports. For One document we done each one, so that we done ea
 ## Stakeholder Register
 Our stakeholder register that we done together.
 1.  Stakeholder Register [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%201/Stakeholder%20register%20Spaceship%20Carl%20and%20Guri.docx)
+
+## Persona
+We done one document for 3 personas
+1. Persona [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%201/PERSONA%20TEMPLATE.docx)
+
+## Resource Needs
+Our document for Resource needs
+1. Resource Needs [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%202/resource_needs.docx)
 
