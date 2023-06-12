@@ -17,7 +17,7 @@ Group members are:
 Our Group meeting reports
 1. Group Meeting Report 1 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%201/1%20Group%20Meeting%20Report%20template.docx)
 1. Group Meeting Report 2 [Click here](https://github.com/CJ10021/ourproject/blob/master/Assignment%202/2%20Group%20Meeting%20Report%20template.docx)
-1. Group Meeting Report 3 [Click here]()
+1. Group Meeting Report 3 [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%203/3%20Group%20Meeting%20Report%20template.docx)
 
 ## Stakeholder Register
 Our stakeholder register that we done together.
@@ -36,6 +36,7 @@ We struggle a bit, but we manage to fix it on the end
 1. Gantt Chart [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%202/Agile%20Gantt%20chart.xlsx)
 
 ## Risk Register
-
+1. Risk Register [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%203/risk_register.docx)
 
 ## User Acceptance Test (UAT)
+1. User Acceptance test [Click here](https://github.com/CJ10021/Tian-Group/blob/master/Assignment%203/User%20Acceptance%20Tests.xlsx)
